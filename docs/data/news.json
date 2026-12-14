@@ -2,6 +2,24 @@
   "schema_version": 1,
   "items": [
     {
+      "date": "2026-12",
+      "date_label": "December 2026",
+      "title": "Excited to join the SIGCOMM 2027 Program Committee!",
+      "show_on_home": true,
+      "body": [
+        {
+          "text": "I am particularly looking forward to contributing to this new chapter of SIGCOMM, with its innovative approach to collaborative reviewing and other "
+        },
+        {
+          "text": "important changes to the conference",
+          "url": "https://conferences.sigcomm.org/sigcomm/2027/cfp/"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
       "date": "2026-11-20",
       "date_label": "20 November 2026",
       "title": "Francisco Pereira wins Best Artifact Award at HotNets 2026!",
