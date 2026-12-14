@@ -17,7 +17,11 @@
         {
           "text": "."
         }
-      ]
+      ],
+      "image": "assets/sigcomm27.svg",
+      "image_alt": "SIGCOMM 2027 — Bangkok",
+      "image_class": "news-image",
+      "image_link": "https://conferences.sigcomm.org/sigcomm/2027/"
     },
     {
       "date": "2026-11-20",
